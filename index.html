@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You, Always</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-ring"></div>
+<canvas id="canvas"></canvas>
+
+<!-- ══ ENVELOPE INTRO ══ -->
+<div id="envelope-screen">
+  <div class="env-label">Something made just for you ♡</div>
+  <div class="envelope" id="envelope">
+    <div class="env-body">
+      <div class="env-letter">
+        <div class="env-letter-text">with all<br>my love ♡</div>
+      </div>
+    </div>
+    <div class="env-flap"></div>
+    <div class="env-seal">
+      <svg viewBox="0 0 36 36" fill="none">
+        <circle cx="18" cy="18" r="17" stroke="rgba(232,96,122,0.5)" stroke-width="1"/>
+        <path d="M18 26 L10 17 C10 13 14 11 18 15 C22 11 26 13 26 17 Z" fill="rgba(232,96,122,0.7)"/>
+      </svg>
+    </div>
+  </div>
+  <button class="open-btn" id="openBtn">Open your gift ♡</button>
+</div>
+
+<!-- ══ LIGHTBOX ══ -->
+<div id="lightbox">
+  <button id="lb-close">×</button>
+  <img id="lb-img" src="" alt="">
+  <div id="lb-caption"></div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<div id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-eyebrow">A gift from my heart to yours</div>
+    <h1 class="hero-title">
+      You are my<br><span class="rose">favourite</span><br>everything.
+    </h1>
+    <p class="hero-sub">Every moment with you feels like something I want to keep forever. So I did.</p>
+    <div class="hero-divider"></div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="video-section">
+    <div class="video-header reveal">
+      <div>
+        <div class="section-tag">Your moments in motion</div>
+        <h2 class="section-title"> Memories</h2>
+      </div>
+      <p class="section-body">These videos, I would love to watch until my breath stop.</p>
+    </div>
+
+    <div class="video-grid reveal d1">
+
+      <!-- ── VIDEO CARD template (repeat for each video) ── -->
+      <div class="v-card" data-index="0">
+        <video preload="metadata" loop>
+          <source src="videos/v1.mp4" type="video/mp4">
+        </video>
+        <div class="v-placeholder">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="rgba(232,96,122,0.3)" stroke-width="1"/><path d="M11 9l8 5-8 5V9z" fill="rgba(232,96,122,0.4)"/></svg>
+          <span>video 01</span>
+        </div>
+        <div class="v-overlay">
+          <div class="v-caption">Your Big Beautiful Eyes..</div>
+          <div class="v-controls">
+            <button class="v-play" title="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)"><path d="M3 2l9 5-9 5V2z"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)" style="display:none"><rect x="2" y="2" width="4" height="10" rx="1"/><rect x="8" y="2" width="4" height="10" rx="1"/></svg>
+            </button>
+            <div class="v-progress-wrap"><div class="v-progress"></div></div>
+            <span class="v-time">0:00</span>
+            <button class="v-mute" title="Mute">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="var(--fog)"><path d="M2 4h3l4-3v11L5 9H2V4z"/><path class="mute-x" d="M10 4l2 2m0-2l-2 2" stroke="var(--fog)" stroke-width="1.2" stroke-linecap="round" display="none"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="v-card" data-index="1">
+        <video preload="metadata" loop>
+          <source src="videos/v2.mp4" type="video/mp4">
+        </video>
+        <div class="v-placeholder">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="rgba(232,96,122,0.3)" stroke-width="1"/><path d="M11 9l8 5-8 5V9z" fill="rgba(232,96,122,0.4)"/></svg>
+          <span>video 02</span>
+        </div>
+        <div class="v-overlay">
+          <div class="v-caption">Your laugh is my favourite sound</div>
+          <div class="v-controls">
+            <button class="v-play" title="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)"><path d="M3 2l9 5-9 5V2z"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)" style="display:none"><rect x="2" y="2" width="4" height="10" rx="1"/><rect x="8" y="2" width="4" height="10" rx="1"/></svg>
+            </button>
+            <div class="v-progress-wrap"><div class="v-progress"></div></div>
+            <span class="v-time">0:00</span>
+            <button class="v-mute" title="Mute">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="var(--fog)"><path d="M2 4h3l4-3v11L5 9H2V4z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="v-card" data-index="2">
+        <video preload="metadata" loop>
+          <source src="videos/v3.mp4" type="video/mp4">
+        </video>
+        <div class="v-placeholder">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="rgba(232,96,122,0.3)" stroke-width="1"/><path d="M11 9l8 5-8 5V9z" fill="rgba(232,96,122,0.4)"/></svg>
+          <span>video 03</span>
+        </div>
+        <div class="v-overlay">
+          <div class="v-caption">Even when you sleep you look so beautiful..</div>
+          <div class="v-controls">
+            <button class="v-play" title="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)"><path d="M3 2l9 5-9 5V2z"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)" style="display:none"><rect x="2" y="2" width="4" height="10" rx="1"/><rect x="8" y="2" width="4" height="10" rx="1"/></svg>
+            </button>
+            <div class="v-progress-wrap"><div class="v-progress"></div></div>
+            <span class="v-time">0:00</span>
+            <button class="v-mute" title="Mute">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="var(--fog)"><path d="M2 4h3l4-3v11L5 9H2V4z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="v-card" data-index="3">
+        <video preload="metadata" loop>
+          <source src="videos/v4.mp4" type="video/mp4">
+        </video>
+        <div class="v-placeholder">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="rgba(232,96,122,0.3)" stroke-width="1"/><path d="M11 9l8 5-8 5V9z" fill="rgba(232,96,122,0.4)"/></svg>
+          <span>video 04</span>
+        </div>
+        <div class="v-overlay">
+          <div class="v-caption">Every road leads back to you</div>
+          <div class="v-controls">
+            <button class="v-play" title="Play/Pause">
+              <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)"><path d="M3 2l9 5-9 5V2z"/></svg>
+              <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="var(--ivory)" style="display:none"><rect x="2" y="2" width="4" height="10" rx="1"/><rect x="8" y="2" width="4" height="10" rx="1"/></svg>
+            </button>
+            <div class="v-progress-wrap"><div class="v-progress"></div></div>
+            <span class="v-time">0:00</span>
+            <button class="v-mute" title="Mute">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="var(--fog)"><path d="M2 4h3l4-3v11L5 9H2V4z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="photo-section">
+    <div class="reveal">
+      <div class="section-tag">Still frames, still felt</div>
+      <h2 class="section-title">Photographs</h2>
+    </div>
+    <div class="photo-masonry reveal d2">
+
+      <div class="p-frame" data-caption="You make every place feel like home">
+        <img src="images/img1.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='220px'">
+        <div class="p-frame-overlay"><span>You make every place feel like home</span></div>
+      </div>
+      <div class="p-frame" data-caption="I remember this like it was yesterday">
+        <img src="images/img2.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='180px'">
+        <div class="p-frame-overlay"><span>I remember this like it was yesterday</span></div>
+      </div>
+      <div class="p-frame" data-caption="My favourite version of the world">
+        <img src="images/img3.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='260px'">
+        <div class="p-frame-overlay"><span>My favourite version of the world</span></div>
+      </div>
+      <div class="p-frame" data-caption="Time stopped here">
+        <img src="images/img4.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='200px'">
+        <div class="p-frame-overlay"><span>Time stopped here</span></div>
+      </div>
+      <div class="p-frame" data-caption="The warmth I always come back to">
+        <img src="images/img5.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='240px'">
+        <div class="p-frame-overlay"><span>The warmth I always come back to</span></div>
+      </div>
+      <div class="p-frame" data-caption="You, always you">
+        <img src="images/img6.jpg" alt="Memory" onerror="this.parentElement.style.minHeight='190px'">
+        <div class="p-frame-overlay"><span>You, always you</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter-section">
+    <div class="letter-card reveal">
+      <div class="letter-lines"></div>
+      <div class="letter-date">Written with love · Always</div>
+      <div class="letter-greeting">My dearest,</div>
+      <div class="letter-body">
+        <p>I made this because words alone never feel like enough.</p>
+        <br>
+        <p>Every photo, every video — they're not just memories. They're proof that something beautiful happened. That we happened.</p>
+        <br>
+        <p>I think about the small things most. The way you laugh at your own jokes before you finish them. The way everything feels quieter and safer when you're near.</p>
+        <br>
+        <p>I don't know how to say "you mean everything to me" without it sounding ordinary. So instead, I made you this. Every frame is a reminder that I was paying attention. That I will always pay attention.</p>
+        <br>
+        <p>Thank you for existing in my world.</p>
+      </div>
+      <div class="letter-sign">— your lonely love ♡</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Made with every piece of my heart.</p>
+    <small>Just for you · Always</small>
+  </footer>
+
+</div>
+
+
+<script src="script.js">
+
+</script>
+</body>
+</html>
